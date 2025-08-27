@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Access One Immigration and International Solutions</title>
+    <!-- Incluye el framework de Tailwind CSS desde el CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configuración para usar colores y fuentes personalizados de Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'azul-rey': '#1e3a8a', // Un tono de azul rey
+                        'rojo-marca': '#dc2626', // Un tono de rojo vibrante
+                        'blanco-claro': '#f8fafc',
+                    },
+                    fontFamily: {
+                        inter: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <!-- Importa la fuente Inter de Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Estilo general para la página -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-blanco-claro text-gray-800">
+
+    <!-- Header / Barra de Navegación -->
+    <header class="bg-white text-azul-rey sticky top-0 z-50 shadow-lg">
+        <nav class="container mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center">
+            <div class="flex items-center">
+                <!-- Espacio para el logo, sin sombra para que el círculo se vea completamente blanco -->
+                <div class="w-20 h-20 bg-white rounded-full mr-4 flex-shrink-0 flex items-center justify-center overflow-hidden">
+                    <img src="https://www.dropbox.com/scl/fi/nn26c2krwu1771rs9vfv0/Logo-AOIIS3.png?rlkey=ksha7dam0kwkrd1fv7vlq3ut5&st=1qlj6mzq&dl=1" alt="Logo de la compañía" class="w-full h-full object-cover">
+                </div>
+                <!-- Reduje el tamaño del título en móvil -->
+                <h1 class="text-xl md:text-3xl font-bold text-azul-rey tracking-wider text-center md:text-left">
+                    Access One Immigration and International Solutions
+                </h1>
+            </div>
+            <!-- Modifiqué la lista de enlaces para que se apilen mejor en móvil -->
+            <div class="mt-4 md:mt-0 flex flex-wrap justify-center gap-2 md:gap-4 text-sm md:text-lg font-semibold">
+                <a href="#quienes-somos" class="text-azul-rey hover:text-rojo-marca transition-colors duration-300 language-link px-2 py-1 md:p-0">Quiénes Somos?</a>
+                <a href="#servicios" class="text-azul-rey hover:text-rojo-marca transition-colors duration-300 language-link px-2 py-1 md:p-0">Servicios</a>
+                <a href="#localizacion" class="text-azul-rey hover:text-rojo-marca transition-colors duration-300 language-link px-2 py-1 md:p-0">Localización</a>
+                <a href="#contactanos" class="text-azul-rey hover:text-rojo-marca transition-colors duration-300 language-link px-2 py-1 md:p-0">Contáctanos</a>
+                <button id="language-switcher" class="bg-rojo-marca text-white font-bold py-2 px-4 rounded-full shadow-md hover:bg-red-700 transition-colors duration-300">English</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Contenido en Español -->
+    <div id="content-es" lang="es">
+        <!-- Sección Principal / Héroe -->
+        <section class="relative bg-azul-rey text-white py-24 md:py-36 text-center overflow-hidden">
+            <div class="container mx-auto px-8 relative z-10">
+                <h2 class="text-4xl md:text-6xl font-extrabold tracking-tight mb-4">
+                    Preparadores de Formularios Migratorios Certificados
+                </h2>
+                <p class="text-lg md:text-xl italic font-light text-rojo-marca">
+                    "No somos abogados, no ofrecemos asesoría legal"
+                </p>
+            </div>
+            <!-- Efecto de fondo sutil -->
+            <div class="absolute inset-0 opacity-20">
+                <svg class="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
+                    <pattern id="pattern-circles-es" x="0" y="0" width="10" height="10" patternUnits="userSpaceOnUse">
+                        <circle cx="2" cy="2" r="1.5" fill="rgba(255, 255, 255, 0.1)"></circle>
+                    </pattern>
+                    <rect x="0" y="0" width="100%" height="100%" fill="url(#pattern-circles-es)"></rect>
+                </svg>
+            </div>
+        </section>
+
+        <!-- Sección 'Quiénes Somos?' -->
+        <section id="quienes-somos" class="py-20 md:py-28 bg-blanco-claro">
+            <div class="container mx-auto px-8">
+                <h2 class="text-3xl md:text-4xl font-bold text-center text-azul-rey mb-12">¿Quiénes Somos?</h2>
+                <div class="flex flex-col md:flex-row items-center gap-10 md:gap-20">
+                    <div class="md:w-1/2 text-xl text-gray-700 leading-relaxed">
+                        <p class="mb-6">
+                            Somos Access One Immigration and International Solutions, un equipo de preparadores de formularios migratorios certificados dedicados a ayudarte a navegar el complejo proceso de inmigración. Con años de experiencia, nos enorgullece ofrecer un servicio profesional, ético y personalizado.
+                        </p>
+                        <p>
+                            Nuestro objetivo es brindarte el apoyo que necesitas para completar tus formularios de manera precisa y oportuna, asegurando que cada detalle esté correcto para tus trámites.
+                        </p>
+                    </div>
+                    <div class="md:w-1/2 flex flex-col sm:flex-row justify-center gap-8">
+                        <!-- Espacio para la foto 1, con tamaño ajustado -->
+                        <div class="text-center">
+                            <div class="w-56 h-56 sm:w-64 sm:h-64 bg-gray-200 rounded-full overflow-hidden flex-shrink-0 shadow-xl mx-auto">
+                                <img src="https://www.dropbox.com/scl/fi/8ywq0fgfqs7058pjgrq38/AP-Office.jpg?rlkey=dydhrd30kg2qz5jxwstqiy9jc&st=2vzcyn5k&dl=1" alt="Miembro del equipo 1" class="w-full h-full object-cover">
+                            </div>
+                            <p class="mt-4 text-xl font-semibold text-azul-rey">Angeleris Pimentel</p>
+                        </div>
+                        <!-- Espacio para la foto 2, con tamaño ajustado -->
+                        <div class="text-center">
+                            <div class="w-56 h-56 sm:w-64 sm:h-64 bg-gray-200 rounded-full overflow-hidden flex-shrink-0 shadow-xl mx-auto mt-0 sm:mt-10">
+                                <img src="https://www.dropbox.com/scl/fi/uf8x4y22mqqvl739swx0z/MR-Office.jpg?rlkey=fqy6rbc7dwef102i8lwiz12e4&st=gc7svdu7&dl=1" alt="Miembro del equipo 2" class="w-full h-full object-cover">
+                            </div>
+                            <p class="mt-4 text-xl font-semibold text-azul-rey">Martha Rodriguez</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 'Servicios que Ofrecemos' -->
+        <section id="servicios" class="py-20 md:py-28 bg-blanco-claro">
+            <div class="container mx-auto px-8">
+                <h2 class="text-3xl md:text-4xl font-bold text-center text-azul-rey mb-12">Servicios que Ofrecemos</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                    <!-- Tarjeta de Servicios Migratorios -->
+                    <div class="bg-white p-8 rounded-3xl shadow-lg hover:shadow-xl transition-shadow duration-300">
+                        <div class="w-full h-56 mb-6 rounded-2xl overflow-hidden">
+                            <img src="https://www.dropbox.com/scl/fi/a9kpmduz62o5dzttvqksj/immigration.jpg?rlkey=fudc39crx26uyuizmfh5h3e2p&st=rlsr9ren&dl=1" alt="Servicios de inmigración" class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-2xl font-semibold text-azul-rey mb-4">Servicios Migratorios</h3>
+                        <ul class="list-disc list-inside text-lg text-gray-700 space-y-3">
+                            <li>Residencia Permanente</li>
+                            <li>Peticiones Familiares</li>
+                            <li>Ley de Ajuste Cubano</li>
+                            <li>Permiso de Trabajo</li>
+                            <li>Ciudadanía</li>
+                            <li>Y más...</li>
+                        </ul>
+                    </div>
+                    <!-- Tarjeta de Notaría -->
+                    <div class="bg-white p-8 rounded-3xl shadow-lg hover:shadow-xl transition-shadow duration-300">
+                        <div class="w-full h-56 mb-6 rounded-2xl overflow-hidden">
+                            <img src="https://www.dropbox.com/scl/fi/6g6wzul2twletejb8y31b/notary.jpg?rlkey=31ey5visj2h7uq7fp2hor5z21&st=devpvz4h&dl=1" alt="Servicios de notaría" class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-2xl font-semibold text-azul-rey mb-4">Servicios de Notaría</h3>
+                        <p class="text-lg text-gray-700">
+                            Ofrecemos servicios de notaría pública para autenticar documentos importantes.
+                        </p>
+                    </div>
+                    <!-- Tarjeta de Envíos a Venezuela -->
+                    <div class="bg-white p-8 rounded-3xl shadow-lg hover:shadow-xl transition-shadow duration-300">
+                        <div class="w-full h-56 mb-6 rounded-2xl overflow-hidden">
+                            <img src="https://www.dropbox.com/scl/fi/iadxsfel0v9r85cju8p9n/shipping.jpg?rlkey=e0ytjmtl803chmq89oet6bgl1&st=hbpil4uo&dl=1" alt="Servicios de envíos" class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-2xl font-semibold text-azul-rey mb-4">Envíos de Paquetes a Venezuela</h3>
+                        <p class="text-lg text-gray-700">
+                            Un servicio confiable para enviar tus paquetes a Venezuela de manera segura y eficiente.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 'Estamos Localizados' -->
+        <section id="localizacion" class="py-20 md:py-28 bg-white">
+            <div class="container mx-auto px-8">
+                <h2 class="text-3xl md:text-4xl font-bold text-center text-azul-rey mb-12">Estamos Localizados</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-20">
+                    <!-- Tarjeta de Inmigración y Notaría -->
+                    <div class="bg-blanco-claro p-10 rounded-3xl shadow-lg border-t-8 border-rojo-marca">
+                        <h3 class="text-2xl font-semibold text-azul-rey mb-6">Servicios Migratorios y de Notaría</h3>
+                        <address class="text-xl text-gray-700 not-italic leading-relaxed">
+                            <p class="font-semibold mb-4">Dirección:</p>
+                            <p class="mb-6">1900 Palm Bay Rd NE Suite G<br>Palm Bay, FL 32905</p>
+                            <p class="font-semibold mb-4">Teléfono:</p>
+                            <p class="text-2xl font-bold text-rojo-marca">321-960-6696</p>
+                        </address>
+                    </div>
+                    <!-- Tarjeta de Envíos a Venezuela -->
+                    <div class="bg-blanco-claro p-10 rounded-3xl shadow-lg border-t-8 border-rojo-marca">
+                        <h3 class="text-2xl font-semibold text-azul-rey mb-6">Recepción de Paquetes a Venezuela</h3>
+                        <address class="text-xl text-gray-700 not-italic leading-relaxed">
+                            <p class="font-semibold mb-4">Dirección:</p>
+                            <p class="mb-6">404 Alminar Ave SE<br>Palm Bay, FL 32909</p>
+                            <p class="font-semibold mb-4">Teléfono:</p>
+                            <p class="text-2xl font-bold text-rojo-marca">321-895-8044</p>
+                        </address>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 'Contáctanos' -->
+        <section id="contactanos" class="py-20 md:py-28 bg-azul-rey text-white text-center">
+            <div class="container mx-auto px-8">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6">Contáctanos Hoy Mismo</h2>
+                <p class="text-xl mb-8 font-light">
+                    Estamos aquí para ayudarte. Llámanos o visítanos.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center items-center gap-8">
+                    <a href="tel:+13219606696" class="bg-rojo-marca text-white font-bold py-5 px-10 rounded-full shadow-lg hover:bg-red-700 transition-colors duration-300 text-lg">
+                        Llamar a Servicios Migratorios
+                    </a>
+                    <a href="tel:+13218958044" class="bg-white text-rojo-marca font-bold py-5 px-10 rounded-full shadow-lg hover:bg-gray-200 transition-colors duration-300 text-lg">
+                        Llamar para Envíos a Venezuela
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-gray-900 text-gray-400 py-6 text-center text-sm">
+            <div class="container mx-auto px-8">
+                <p>&copy; 2024 Access One Immigration and International Solutions. Todos los derechos reservados.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Contenido en Inglés (inicialmente oculto) -->
+    <div id="content-en" lang="en" class="hidden">
+        <!-- Main Section / Hero -->
+        <section class="relative bg-azul-rey text-white py-24 md:py-36 text-center overflow-hidden">
+            <div class="container mx-auto px-8 relative z-10">
+                <h2 class="text-4xl md:text-6xl font-extrabold tracking-tight mb-4">
+                    Certified Immigration Form Preparers
+                </h2>
+                <p class="text-lg md:text-xl italic font-light text-rojo-marca">
+                    "We are not attorneys, we do not offer legal advice"
+                </p>
+            </div>
+            <!-- Subtle background effect -->
+            <div class="absolute inset-0 opacity-20">
+                <svg class="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
+                    <pattern id="pattern-circles-en" x="0" y="0" width="10" height="10" patternUnits="userSpaceOnUse">
+                        <circle cx="2" cy="2" r="1.5" fill="rgba(255, 255, 255, 0.1)"></circle>
+                    </pattern>
+                    <rect x="0" y="0" width="100%" height="100%" fill="url(#pattern-circles-en)"></rect>
+                </svg>
+            </div>
+        </section>
+
+        <!-- 'About Us' Section -->
+        <section id="quienes-somos-en" class="py-20 md:py-28 bg-blanco-claro">
+            <div class="container mx-auto px-8">
+                <h2 class="text-3xl md:text-4xl font-bold text-center text-azul-rey mb-12">About Us</h2>
+                <div class="flex flex-col md:flex-row items-center gap-10 md:gap-20">
+                    <div class="md:w-1/2 text-xl text-gray-700 leading-relaxed">
+                        <p class="mb-6">
+                            We are Access One Immigration and International Solutions, a team of certified immigration form preparers dedicated to helping you navigate the complex immigration process. With years of experience, we are proud to offer professional, ethical, and personalized service.
+                        </p>
+                        <p>
+                            Our goal is to provide the support you need to complete your forms accurately and on time, ensuring every detail is correct for your procedures.
+                        </p>
+                    </div>
+                    <div class="md:w-1/2 flex flex-col sm:flex-row justify-center gap-8">
+                        <!-- Space for photo 1, adjusted size -->
+                        <div class="text-center">
+                            <div class="w-56 h-56 sm:w-64 sm:h-64 bg-gray-200 rounded-full overflow-hidden flex-shrink-0 shadow-xl mx-auto">
+                                <img src="https://www.dropbox.com/scl/fi/8ywq0fgfqs7058pjgrq38/AP-Office.jpg?rlkey=dydhrd30kg2qz5jxwstqiy9jc&st=2vzcyn5k&dl=1" alt="Team member 1" class="w-full h-full object-cover">
+                            </div>
+                            <p class="mt-4 text-xl font-semibold text-azul-rey">Angeleris Pimentel</p>
+                        </div>
+                        <!-- Space for photo 2, adjusted size -->
+                        <div class="text-center">
+                            <div class="w-56 h-56 sm:w-64 sm:h-64 bg-gray-200 rounded-full overflow-hidden flex-shrink-0 shadow-xl mx-auto mt-0 sm:mt-10">
+                                <img src="https://www.dropbox.com/scl/fi/uf8x4y22mqqvl739swx0z/MR-Office.jpg?rlkey=fqy6rbc7dwef102i8lwiz12e4&st=gc7svdu7&dl=1" alt="Team member 2" class="w-full h-full object-cover">
+                            </div>
+                            <p class="mt-4 text-xl font-semibold text-azul-rey">Martha Rodriguez</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 'Services We Offer' Section -->
+        <section id="servicios-en" class="py-20 md:py-28 bg-blanco-claro">
+            <div class="container mx-auto px-8">
+                <h2 class="text-3xl md:text-4xl font-bold text-center text-azul-rey mb-12">Services We Offer</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                    <!-- Immigration Services Card -->
+                    <div class="bg-white p-8 rounded-3xl shadow-lg hover:shadow-xl transition-shadow duration-300">
+                        <div class="w-full h-56 mb-6 rounded-2xl overflow-hidden">
+                            <img src="https://www.dropbox.com/scl/fi/a9kpmduz62o5dzttvqksj/immigration.jpg?rlkey=fudc39crx26uyuizmfh5h3e2p&st=rlsr9ren&dl=1" alt="Immigration services" class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-2xl font-semibold text-azul-rey mb-4">Immigration Services</h3>
+                        <ul class="list-disc list-inside text-lg text-gray-700 space-y-3">
+                            <li>Permanent Residency</li>
+                            <li>Family Petitions</li>
+                            <li>Cuban Adjustment Act</li>
+                            <li>Work Permits</li>
+                            <li>Citizenship</li>
+                            <li>And more...</li>
+                        </ul>
+                    </div>
+                    <!-- Notary Services Card -->
+                    <div class="bg-white p-8 rounded-3xl shadow-lg hover:shadow-xl transition-shadow duration-300">
+                        <div class="w-full h-56 mb-6 rounded-2xl overflow-hidden">
+                            <img src="https://www.dropbox.com/scl/fi/6g6wzul2twletejb8y31b/notary.jpg?rlkey=31ey5visj2h7uq7fp2hor5z21&st=devpvz4h&dl=1" alt="Notary services" class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-2xl font-semibold text-azul-rey mb-4">Notary Services</h3>
+                        <p class="text-lg text-gray-700">
+                            We offer public notary services to authenticate important documents.
+                        </p>
+                    </div>
+                    <!-- Shipping to Venezuela Card -->
+                    <div class="bg-white p-8 rounded-3xl shadow-lg hover:shadow-xl transition-shadow duration-300">
+                        <div class="w-full h-56 mb-6 rounded-2xl overflow-hidden">
+                            <img src="https://www.dropbox.com/scl/fi/iadxsfel0v9r85cju8p9n/shipping.jpg?rlkey=e0ytjmtl803chmq89oet6bgl1&st=hbpil4uo&dl=1" alt="Shipping services" class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="text-2xl font-semibold text-azul-rey mb-4">Shipping to Venezuela</h3>
+                        <p class="text-lg text-gray-700">
+                            A reliable service to send your packages to Venezuela safely and efficiently.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 'Our Locations' Section -->
+        <section id="localizacion-en" class="py-20 md:py-28 bg-white">
+            <div class="container mx-auto px-8">
+                <h2 class="text-3xl md:text-4xl font-bold text-center text-azul-rey mb-12">Our Locations</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-20">
+                    <!-- Immigration and Notary Card -->
+                    <div class="bg-blanco-claro p-10 rounded-3xl shadow-lg border-t-8 border-rojo-marca">
+                        <h3 class="text-2xl font-semibold text-azul-rey mb-6">Immigration and Notary Services</h3>
+                        <address class="text-xl text-gray-700 not-italic leading-relaxed">
+                            <p class="font-semibold mb-4">Address:</p>
+                            <p class="mb-6">1900 Palm Bay Rd NE Suite G<br>Palm Bay, FL 32905</p>
+                            <p class="font-semibold mb-4">Phone:</p>
+                            <p class="text-2xl font-bold text-rojo-marca">321-960-6696</p>
+                        </address>
+                    </div>
+                    <!-- Shipping to Venezuela Card -->
+                    <div class="bg-blanco-claro p-10 rounded-3xl shadow-lg border-t-8 border-rojo-marca">
+                        <h3 class="text-2xl font-semibold text-azul-rey mb-6">Venezuela Package Drop-off</h3>
+                        <address class="text-xl text-gray-700 not-italic leading-relaxed">
+                            <p class="font-semibold mb-4">Address:</p>
+                            <p class="mb-6">404 Alminar Ave SE<br>Palm Bay, FL 32909</p>
+                            <p class="font-semibold mb-4">Phone:</p>
+                            <p class="text-2xl font-bold text-rojo-marca">321-895-8044</p>
+                        </address>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 'Contáctanos' -->
+        <section id="contactanos-en" class="py-20 md:py-28 bg-azul-rey text-white text-center">
+            <div class="container mx-auto px-8">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6">Contact Us Today</h2>
+                <p class="text-xl mb-8 font-light">
+                    We are here to help. Call or visit us.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center items-center gap-8">
+                    <a href="tel:+13219606696" class="bg-rojo-marca text-white font-bold py-5 px-10 rounded-full shadow-lg hover:bg-red-700 transition-colors duration-300 text-lg">
+                        Call for Immigration Services
+                    </a>
+                    <a href="tel:+13218958044" class="bg-white text-rojo-marca font-bold py-5 px-10 rounded-full shadow-lg hover:bg-gray-200 transition-colors duration-300 text-lg">
+                        Call for Venezuela Shipping
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-gray-900 text-gray-400 py-6 text-center text-sm">
+            <div class="container mx-auto px-8">
+                <p>&copy; 2024 Access One Immigration and International Solutions. All Rights Reserved.</p>
+            </div>
+        </footer>
+    </div>
+    
+    <script>
+        // Obtiene las secciones de contenido y el botón de idioma
+        const contentEs = document.getElementById('content-es');
+        const contentEn = document.getElementById('content-en');
+        const languageSwitcher = document.getElementById('language-switcher');
+        const navLinks = document.querySelectorAll('.language-link');
+        const headerNav = document.querySelector('nav');
+
+        // Función para cambiar entre idiomas
+        function switchLanguage() {
+            if (contentEn.classList.contains('hidden')) {
+                // Cambia a inglés
+                contentEs.classList.add('hidden');
+                contentEn.classList.remove('hidden');
+                languageSwitcher.textContent = 'Español';
+                document.documentElement.lang = 'en';
+                navLinks[0].textContent = 'About Us?';
+                navLinks[1].textContent = 'Services';
+                navLinks[2].textContent = 'Locations';
+                navLinks[3].textContent = 'Contact Us';
+            } else {
+                // Cambia a español
+                contentEn.classList.add('hidden');
+                contentEs.classList.remove('hidden');
+                languageSwitcher.textContent = 'English';
+                document.documentElement.lang = 'es';
+                navLinks[0].textContent = 'Quiénes Somos?';
+                navLinks[1].textContent = 'Servicios';
+                navLinks[2].textContent = 'Localización';
+                navLinks[3].textContent = 'Contáctanos';
+            }
+        }
+
+        // Agrega un evento al botón para que llame a la función de cambio de idioma
+        languageSwitcher.addEventListener('click', switchLanguage);
+
+    </script>
+</body>
+</html>
